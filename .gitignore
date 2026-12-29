@@ -1,0 +1,15 @@
+# environments
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# generated data (reproducible from experiments/generate_datasets.py)
+data/generated/
+
+# large or intermediate experiment outputs
+artifacts/quick/
+artifacts/logs/

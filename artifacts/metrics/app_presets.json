@@ -1,0 +1,47 @@
+{
+ "Ordinary design (80th percentile of random designs)": {
+  "r": 23.50464578100919,
+  "L": 68.18564233314488,
+  "h": -5.200904630649415,
+  "b": 126.11969466975373
+ },
+ "Model A's pick from 100,000 candidates (pool 0)": {
+  "r": 14.13407805258801,
+  "L": 84.53718800735739,
+  "h": 5.855082086515639,
+  "b": 137.27835707315637,
+  "pred_kg": 1.6397730866385825,
+  "ref_kg": 0.044977827791187405,
+  "best_kg": 1.6132868111838363,
+  "status": "travel-limited",
+  "delta_avail": 0.06857324979547741,
+  "budget": 100000,
+  "method": "A (ideal)"
+ },
+ "Best validated strategy's pick: NN residual on B (pool 0)": {
+  "r": 14.49396056607807,
+  "L": 60.14389997537795,
+  "h": 9.788739862833882,
+  "b": 110.70860114538547,
+  "pred_kg": 1.5960879266628347,
+  "ref_kg": 1.6132868111838363,
+  "best_kg": 1.6132868111838363,
+  "status": "travel-limited",
+  "delta_avail": 2.459618992910414,
+  "budget": 100000,
+  "method": "NN residual on B"
+ },
+ "B* (frictionless) pick from 100,000 candidates (pool 0)": {
+  "r": 17.02828641999608,
+  "L": 63.24064629971099,
+  "h": 9.796129558396018,
+  "b": 116.09634291018955,
+  "pred_kg": 1.6397730866385825,
+  "ref_kg": 1.0794342241029196,
+  "best_kg": 1.6132868111838363,
+  "status": "torque-limited",
+  "delta_avail": 2.5237165227164766,
+  "budget": 100000,
+  "method": "B* (quasi-static, frictionless)"
+ }
+}

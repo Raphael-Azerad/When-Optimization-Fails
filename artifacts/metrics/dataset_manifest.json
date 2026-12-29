@@ -1,0 +1,125 @@
+{
+ "config": "full",
+ "seed": 20260101,
+ "sets": {
+  "train": {
+   "n": 100000,
+   "seed": 20260102,
+   "sampling_seconds": 0.043278333032503724,
+   "label_and_feature_seconds": 4.135735249961726,
+   "drawn": 211054,
+   "accepted_fraction_of_box": 0.47472210903370704,
+   "rejected_by_reason": {
+    "insufficient opening": 24840,
+    "unreachable object": 86022
+   },
+   "ref_status_counts": {
+    "4": 95848,
+    "5": 24,
+    "6": 4128
+   }
+  },
+  "test_iid": {
+   "n": 20000,
+   "seed": 20260103,
+   "sampling_seconds": 0.007846833090297878,
+   "label_and_feature_seconds": 0.5563416249351576,
+   "drawn": 42718,
+   "accepted_fraction_of_box": 0.47410927477878173,
+   "rejected_by_reason": {
+    "insufficient opening": 5103,
+    "unreachable object": 17362
+   },
+   "ref_status_counts": {
+    "4": 19115,
+    "5": 3,
+    "6": 882
+   }
+  },
+  "test_extrap_r": {
+   "n": 20000,
+   "seed": 20260104,
+   "sampling_seconds": 0.02304304193239659,
+   "label_and_feature_seconds": 0.5640632919967175,
+   "drawn": 133980,
+   "accepted_fraction_of_box": 0.4745932228690849,
+   "rejected_by_reason": {
+    "insufficient opening": 15675,
+    "unreachable object": 54719,
+    "outside region": 43537
+   },
+   "ref_status_counts": {
+    "4": 19534,
+    "6": 466
+   }
+  },
+  "test_combo": {
+   "n": 20000,
+   "seed": 20260105,
+   "sampling_seconds": 0.0643373749917373,
+   "label_and_feature_seconds": 0.5618772500893101,
+   "drawn": 396091,
+   "accepted_fraction_of_box": 0.47550689109320843,
+   "rejected_by_reason": {
+    "insufficient opening": 46348,
+    "unreachable object": 161399,
+    "outside region": 168311
+   },
+   "ref_status_counts": {
+    "4": 19425,
+    "6": 575
+   }
+  },
+  "test_env_k": {
+   "n": 20000,
+   "seed": 20260106,
+   "sampling_seconds": 0.007293500006198883,
+   "label_and_feature_seconds": 0.5580717920092866,
+   "drawn": 42465,
+   "accepted_fraction_of_box": 0.47698104321205703,
+   "rejected_by_reason": {
+    "insufficient opening": 4998,
+    "unreachable object": 17212
+   },
+   "ref_status_counts": {
+    "4": 19701,
+    "5": 2,
+    "6": 297
+   }
+  },
+  "test_env_tau": {
+   "n": 20000,
+   "seed": 20260107,
+   "sampling_seconds": 0.0071323750307783484,
+   "label_and_feature_seconds": 0.5588251249864697,
+   "drawn": 42590,
+   "accepted_fraction_of_box": 0.4765907490021132,
+   "rejected_by_reason": {
+    "insufficient opening": 4938,
+    "unreachable object": 17354
+   },
+   "ref_status_counts": {
+    "4": 18618,
+    "5": 123,
+    "6": 1259
+   }
+  },
+  "test_hidden_friction": {
+   "same_inputs_as": "test_iid",
+   "losses": {
+    "mu_guide": 0.25,
+    "mu_pin": 0.25,
+    "pin_radius": 1.5,
+    "jaw_height": 12.0,
+    "carriage_length": 30.0
+   }
+  }
+ },
+ "reference_losses": {
+  "mu_guide": 0.15,
+  "mu_pin": 0.15,
+  "pin_radius": 1.5,
+  "jaw_height": 12.0,
+  "carriage_length": 30.0
+ }
+}

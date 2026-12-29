@@ -1,0 +1,55 @@
+# Configuration used for every result reported in the README and docs.
+seed: 20260101
+
+environment:          # default operating point (hypothetical assumptions)
+  W: 40.0
+  torque_Nm: 0.20
+  mu: 0.35
+  k: 12.0
+  N_cap: 30.0
+  accel: 3.0
+  theta0_deg: 40.0
+  theta_max_deg: 155.0
+
+training_env_ranges:  # observable conditions varied in training data
+  W: [36.0, 44.0]
+  torque_Nm: [0.12, 0.28]
+  k_log: [6.0, 24.0]
+
+datasets:
+  n_train: 100000
+  n_test: 20000
+  holdout_r_min: 26.0          # Exp B: train r <= 26, test r in (26, 30]
+  combo_r_min: 24.0            # Exp C: exclude r > 24 AND L < 60 from training
+  combo_L_max: 60.0
+  env_k_test: [24.0, 48.0]     # Exp E1: stiffer pads than ever seen (log-uniform)
+  env_tau_test: [0.28, 0.36]   # Exp E2: stronger motors than ever seen
+  hidden_losses: {mu_guide: 0.25, mu_pin: 0.25}   # Exp E3: unobserved friction change
+
+learning:
+  train_sizes: [100, 300, 1000, 3000, 10000, 30000, 100000]
+  seeds: [0, 1, 2]
+  generalization_train_size: 30000
+
+optimization:
+  n_pools: 100
+  pool_size: 100000
+  budgets: [10, 100, 1000, 10000, 100000]
+  surrogate_train_sizes: [1000, 10000, 100000]
+  stiffness_sweep: [6, 12, 24, 48, 120]
+  sweep_pools: 40
+  sweep_pool_size: 10000
+
+robustness:
+  m_req: 0.5                  # hypothetical task requirement, kg
+  n_nominal_train: 12000
+  n_nominal_test: 3000
+  n_real: 256
+  n_real_test: 2048
+  convergence_designs: 12
+  convergence_max_real: 16384
+  small_mc: 16
+  n_pools: 20
+  pool_size: 2000
+  budgets: [20, 200, 2000]
+  n_real_final: 8192

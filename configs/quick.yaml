@@ -1,0 +1,44 @@
+# Smoke-test configuration: exercises the full workflow in a few minutes.
+# Its outputs are written to artifacts/quick/ and must never be reported as results.
+seed: 777
+
+environment: {W: 40.0, torque_Nm: 0.20, mu: 0.35, k: 12.0, N_cap: 30.0, accel: 3.0, theta0_deg: 40.0, theta_max_deg: 155.0}
+training_env_ranges: {W: [36.0, 44.0], torque_Nm: [0.12, 0.28], k_log: [6.0, 24.0]}
+
+datasets:
+  n_train: 4000
+  n_test: 2000
+  holdout_r_min: 26.0
+  combo_r_min: 24.0
+  combo_L_max: 60.0
+  env_k_test: [24.0, 48.0]
+  env_tau_test: [0.28, 0.36]
+  hidden_losses: {mu_guide: 0.25, mu_pin: 0.25}
+
+learning:
+  train_sizes: [300, 1000, 4000]
+  seeds: [0]
+  generalization_train_size: 2000
+
+optimization:
+  n_pools: 6
+  pool_size: 10000
+  budgets: [10, 100, 1000, 10000]
+  surrogate_train_sizes: [1000, 4000]
+  stiffness_sweep: [12, 120]
+  sweep_pools: 5
+  sweep_pool_size: 2000
+
+robustness:
+  m_req: 0.5
+  n_nominal_train: 800
+  n_nominal_test: 200
+  n_real: 64
+  n_real_test: 256
+  convergence_designs: 3
+  convergence_max_real: 1024
+  small_mc: 16
+  n_pools: 3
+  pool_size: 200
+  budgets: [20, 200]
+  n_real_final: 512

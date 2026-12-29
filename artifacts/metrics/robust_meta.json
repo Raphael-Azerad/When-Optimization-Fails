@@ -1,0 +1,27 @@
+{
+ "tolerances": {
+  "r": 0.15,
+  "L": 0.2,
+  "h": 0.2,
+  "b": 0.25,
+  "W": 1.0,
+  "tau_rel": 0.1,
+  "k_rel": 0.2,
+  "mu_lo": 0.25,
+  "mu_hi": 0.45
+ },
+ "m_req": 0.5,
+ "q_cap": 2.1082796828210344,
+ "train_label_seconds": 148.35852237499785,
+ "reference_evals_for_training_labels": 3072000,
+ "reference_evals_per_design": {
+  "monte_carlo": 256,
+  "delta": 15,
+  "small_mc": 16,
+  "nn_direct": 1,
+  "nn_residual": 15
+ },
+ "break_even_designs_direct_vs_mc": 12047.058823529413,
+ "break_even_designs_residual_vs_mc": 13493.775933609959,
+ "wall_seconds": 1148.5068152920576
+}

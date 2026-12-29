@@ -1,0 +1,3 @@
+method,tied_per_pool,tied_mean_kg,tied_best_kg,pct_picks_at_cap_1000,pct_picks_at_cap_10000,pct_picks_at_cap_100000
+A (ideal),24.35,0.10854343226042422,0.2979417495352346,15.0,90.0,100.0
+"B* (quasi-static, frictionless)",24.9,1.2345023955619971,1.5399263995918997,22.0,94.0,100.0

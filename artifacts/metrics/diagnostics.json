@@ -1,0 +1,23 @@
+{
+ "identity_max_rel_dev": 2.220446049250313e-16,
+ "identity_rows": 3564,
+ "r2": {
+  "A_error ~ min(log R, 0)": 0.9696652502896044,
+  "A_error ~ min(log R,0) + log Gamma + 1/|J_end|": 0.9973485154952757,
+  "B_error ~ min(log R, 0)": 0.11671910058777757,
+  "B_error ~ log Gamma": 0.8660323118893916,
+  "B_error ~ min(log R,0) + log Gamma + 1/|J_end| + |tan phi|": 0.9273936994776624,
+  "B*_error ~ 1/|J_end| + |tan phi|": 0.08832156324399998
+ },
+ "share_A_overestimates_by_50pct": 0.02532,
+ "share_B_overestimates_by_50pct": 0.0,
+ "status_shares_default_pool": {
+  "torque-limited": 0.96169,
+  "travel-limited": 0.0383,
+  "force-cap-limited": 1e-05
+ },
+ "torque_nonmonotone_share": 8e-05,
+ "Bstar_minus_C_median_N": 1.094274210753042,
+ "best_method_at_top_budget": "NN residual on B",
+ "best_method_size": 100000
+}
